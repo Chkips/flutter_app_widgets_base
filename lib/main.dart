@@ -20,7 +20,7 @@ class MyApp extends StatelessWidget {
           child: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
-              // Étape 3 : Container stylisé
+              // Étape 3 – Container
               Container(
                 margin: const EdgeInsets.all(20),
                 padding: const EdgeInsets.all(16),
@@ -36,7 +36,7 @@ class MyApp extends StatelessWidget {
 
               const SizedBox(height: 16),
 
-              // Étape 4 : Stack (superposition)
+              // Étape 4 – Stack
               Stack(
                 alignment: Alignment.center,
                 children: [
@@ -54,6 +54,20 @@ class MyApp extends StatelessWidget {
               ),
 
               const SizedBox(height: 16),
+
+              // Étape 5 – Row avec icônes
+              Row(
+                mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                crossAxisAlignment: CrossAxisAlignment.center,
+                children: const [
+                  Icon(Icons.home, color: Colors.blue, size: 40),
+                  Icon(Icons.star, color: Colors.amber, size: 40),
+                  Icon(Icons.settings, color: Colors.grey, size: 40),
+                ],
+              ),
+
+              const SizedBox(height: 16),
+
               const Text(
                 'CR Atelier Flutter 2',
                 style: TextStyle(fontWeight: FontWeight.bold, fontSize: 18),
