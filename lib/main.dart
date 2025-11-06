@@ -55,7 +55,7 @@ class MyApp extends StatelessWidget {
 
               const SizedBox(height: 16),
 
-              // Étape 5 – Row avec icônes
+              // Étape 5 – Row
               Row(
                 mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                 crossAxisAlignment: CrossAxisAlignment.center,
@@ -66,11 +66,18 @@ class MyApp extends StatelessWidget {
                 ],
               ),
 
-              const SizedBox(height: 16),
+              const SizedBox(height: 20),
 
-              const Text(
-                'CR Atelier Flutter 2',
-                style: TextStyle(fontWeight: FontWeight.bold, fontSize: 18),
+              // Étape 6 – Deuxième Column
+              Column(
+                mainAxisAlignment: MainAxisAlignment.center,
+                crossAxisAlignment: CrossAxisAlignment.center,
+                children: const [
+                  Text('Titre principal', style: TextStyle(fontSize: 22)),
+                  SizedBox(height: 20),
+                  Text('Sous-titre ou description'),
+                  Icon(Icons.thumb_up, color: Colors.green, size: 40),
+                ],
               ),
             ],
           ),
