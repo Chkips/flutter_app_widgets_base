@@ -18,65 +18,53 @@ class MyApp extends StatelessWidget {
         ),
         body: Center(
           child: Column(
-            mainAxisSize: MainAxisSize.min,
+            mainAxisAlignment: MainAxisAlignment.spaceAround,   // perso
+            crossAxisAlignment: CrossAxisAlignment.center,       // perso
             children: [
-              // Étape 3 – Container
+              // Étape 3 – Container stylisé (légèrement perso)
               Container(
-                margin: const EdgeInsets.all(20),
-                padding: const EdgeInsets.all(16),
+                margin: const EdgeInsets.all(30),
+                padding: const EdgeInsets.all(20),
                 decoration: BoxDecoration(
-                  color: Colors.blueAccent,
-                  borderRadius: BorderRadius.circular(12),
+                  color: Colors.purpleAccent,
+                  borderRadius: BorderRadius.circular(20),
                 ),
                 child: const Text(
-                  'Boîte stylisée avec Container',
-                  style: TextStyle(color: Colors.white, fontSize: 18),
+                  'Container personnalisé',
+                  style: TextStyle(color: Colors.white, fontSize: 20),
                 ),
               ),
 
-              const SizedBox(height: 16),
-
-              // Étape 4 – Stack
+              // Étape 4 – Stack (perso: alignment topRight)
               Stack(
-                alignment: Alignment.center,
+                alignment: Alignment.topRight,
                 children: [
-                  Container(
-                    width: 200,
-                    height: 200,
-                    color: Colors.blue[100],
-                  ),
-                  const Icon(Icons.star, size: 100, color: Colors.amber),
+                  Container(width: 180, height: 180, color: Colors.green[200]),
+                  const Icon(Icons.favorite, size: 90, color: Colors.red),
                   const Text(
-                    'Superposé !',
-                    style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
+                    'Modifié !',
+                    style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
                   ),
                 ],
               ),
 
-              const SizedBox(height: 16),
-
-              // Étape 5 – Row
+              // Étape 5 – Row (perso: couleurs + spaceAround)
               Row(
-                mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-                crossAxisAlignment: CrossAxisAlignment.center,
+                mainAxisAlignment: MainAxisAlignment.spaceAround,
                 children: const [
-                  Icon(Icons.home, color: Colors.blue, size: 40),
-                  Icon(Icons.star, color: Colors.amber, size: 40),
-                  Icon(Icons.settings, color: Colors.grey, size: 40),
+                  Icon(Icons.home, color: Colors.orange, size: 40),
+                  Icon(Icons.star, color: Colors.pink, size: 40),
+                  Icon(Icons.settings, color: Colors.black54, size: 40),
                 ],
               ),
 
-              const SizedBox(height: 20),
-
-              // Étape 6 – Deuxième Column
-              Column(
-                mainAxisAlignment: MainAxisAlignment.center,
-                crossAxisAlignment: CrossAxisAlignment.center,
-                children: const [
-                  Text('Titre principal', style: TextStyle(fontSize: 22)),
+              // Étape 6 – Deuxième Column (perso: textes)
+              const Column(
+                children: [
+                  Text('Titre ajusté', style: TextStyle(fontSize: 24)),
                   SizedBox(height: 20),
-                  Text('Sous-titre ou description'),
-                  Icon(Icons.thumb_up, color: Colors.green, size: 40),
+                  Text('Sous-titre modifié'),
+                  Icon(Icons.thumb_up, color: Colors.blue, size: 45),
                 ],
               ),
             ],
